@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Leekshitha — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+    }
+
+    nav {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      color: #e8543e;
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e8543e;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #e8543e;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    section {
+      background-color: white;
+      padding: 40px;
+      margin-bottom: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    section h2 {
+      font-size: 32px;
+      color: #e8543e;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    section p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .skill-tag {
+      background-color: #e8543e;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .project-card {
+      background: linear-gradient(135deg, #f5f7fa 0%, #f0f0f0 100%);
+      padding: 25px;
+      border-radius: 10px;
+      border-left: 5px solid #e8543e;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(232, 84, 62, 0.15);
+    }
+
+    .project-card h3 {
+      color: #e8543e;
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: #555;
+      font-size: 15px;
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .project-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tech-tag {
+      background-color: #e8543e;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 15px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 30px;
+      background-color: #e8543e;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s;
+      border: 2px solid #e8543e;
+    }
+
+    .btn:hover {
+      background-color: white;
+      color: #e8543e;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 60px;
+    }
+
+    footer p {
+      color: #ccc;
+      margin: 5px 0;
+    }
+
+    footer a {
+      color: #e8543e;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Leekshitha</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>Hi, I'm Leekshitha</h1>
+    <p>CSD Engineering Student | Singer | Model | Speaker — Building beautiful websites and exploring the intersection of code and creativity.</p>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm a passionate CSD engineering student at Srinivas Institute of Technology, balancing my love for coding with my creative pursuits. By day, I'm building functional, beautiful websites and learning new technologies. By night, I'm singing, modeling, and speaking at events.</p>
+    <p>I believe in the power of combining technical skills with creative expression. This portfolio is a reflection of that philosophy — a space where engineering meets art.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="skill-tag">HTML</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Responsive Design</span>
+      <span class="skill-tag">Problem Solving</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio showcasing my work in web development. Features a modern design with smooth interactions and mobile optimization.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">Responsive</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>To-Do Task Manager</h3>
+        <p>An interactive task management application that lets users add, delete, and mark tasks as complete. Built with vanilla JavaScript for a smooth user experience.</p>
+        <div class="project-tech">
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">DOM Manipulation</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Python Chat Bot</h3>
+        <p>A Python-based chatbot that uses natural language processing to respond intelligently to user queries. Great for learning automation and AI basics.</p>
+        <div class="project-tech">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">NLP</span>
+          <span class="tech-tag">Automation</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>A real-time weather application that fetches current weather data from an API. Shows temperature, humidity, and forecasts with a clean interface.</p>
+        <div class="project-tech">
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">API</span>
+          <span class="tech-tag">HTML/CSS</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>E-Commerce Product Page</h3>
+        <p>A responsive product listing page with filters, sorting, and shopping cart functionality. Demonstrates modern web design best practices.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Personal Blog</h3>
+        <p>A blogging platform where I share my thoughts on tech, music, and life. Features a clean design, easy navigation, and mobile responsiveness.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Get In Touch</h2>
+    <p style="text-align: center; margin-bottom: 25px;">I'd love to hear from you! Whether you want to collaborate, chat about tech and music, or just say hi — feel free to reach out.</p>
+    <div style="text-align: center;">
+      <a href="mailto:youremail@gmail.com" class="btn">Send Me an Email</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Leekshitha. All rights reserved.</p>
+  <p>Built with <span style="color: #e8543e;">❤️</span> using HTML, CSS & JavaScript</p>
+  <p>Srinivas Institute of Technology | CSD Branch | Semester 4</p>
+</footer>
+
+</body>
+</html>
